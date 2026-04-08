@@ -1,9 +1,9 @@
 # TALLER GIT
 
-## Sofia Pacheco
+## Sofia Pacheco - Juan Coronel
 
 Mi primer GIT
 
-# Practoca del 8/abril
+# Practica del 8/abril
 
 Aprendiendo a usar GIT
